@@ -1,0 +1,21 @@
+{
+  "dataset_name": "cuad_style_local_sample",
+  "recommended_public_dataset": {
+    "name": "Contract Understanding Atticus Dataset (CUAD)",
+    "publisher": "The Atticus Project",
+    "license": "CC BY 4.0 for the dataset annotations",
+    "dataset_url": "https://www.atticusprojectai.org/cuad/",
+    "datasheet_url": "https://huggingface.co/datasets/theatticusproject/cuad/resolve/main/CUAD_v1/CUAD%20v1%20ReadMe%20_%20Datasheet/Datasheet_for_Contract_Understanding_Atticus_Dataset_%28CUAD%29_v1.pdf",
+    "notes": [
+      "CUAD contains 510 commercial contracts and 13,000+ labels across 41 clause types.",
+      "The dataset is meant to support legal NLP research and tool development, not replace lawyer review.",
+      "This repository does not redistribute CUAD. It uses a local CUAD-style sample for a lightweight portfolio-safe MVP."
+    ]
+  },
+  "model_reference": {
+    "family": "Gemma",
+    "recommended_model": "Gemma 4",
+    "model_page": "https://deepmind.google/models/gemma/",
+    "reason": "Gemma 4 is positioned by Google DeepMind as an open model family for advanced reasoning and agentic workflows."
+  }
+}
